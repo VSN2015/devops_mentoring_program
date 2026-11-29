@@ -16,6 +16,7 @@ Day 22: Swarm concepts
   - Là định nghĩa (blueprint) về cách bạn muốn chạy container trên cụm swarm (bao gồm dùng image nào, mở port nào, số lượng replica, cấu hình mạng, volume, etc). Khi đưa service vào swarm, swarm sẽ tự động rải các container đó xuống các node (bao gôm cả manager và worker nodes (default))
 
 - Task
-  - 
+  - Là đơn vị công việc nhỏ nhất mà swarm lập lịch (scheduling) và thực thi (execute). Mỗi task thường chứa 1 container. Khi 1 task thất bại hoặc bị dừng, swarm sẽ tự động tạo 1 task mới (tương ứng với 1 container mới) để đảm bảo đủ số lượng replica đã chỉ định khi tạo service.
 
 - Replica
+  - Là số lượng bản sao của service mà bạn muốn chạy song song trên cụm. 
